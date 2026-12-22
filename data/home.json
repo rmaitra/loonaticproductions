@@ -1,0 +1,128 @@
+{
+  "banner": [
+    {
+      "title": "There’s No Stopping a Loonatic",
+      "text": "Music and video production from Minneapolis.",
+      "button": "Listen",
+      "link": "#music",
+      "fan": [
+        "era-of-women",
+        "purple-tears",
+        "the-number-you-have-dialed",
+        "reimagination",
+        "ima-do-me",
+        "if-i-had-the-words",
+        "in-the-morning"
+      ]
+    },
+    {
+      "release": "bob-tribute",
+      "label": "New album"
+    },
+    {
+      "release": "era-of-women"
+    },
+    {
+      "release": "the-number-you-have-dialed"
+    },
+    {
+      "video": "Sy7VqNvyaII"
+    },
+    {
+      "release": "yellow-son"
+    }
+  ],
+  "artists": [
+    "the-raj",
+    "jesse",
+    "john-swardson",
+    "emil-carson",
+    "jono",
+    "katie-cashman",
+    "esber",
+    "joe-moran",
+    "rudy-nelson"
+  ],
+  "music": [
+    "bob-tribute",
+    "era-of-women",
+    "reimagination",
+    "the-number-you-have-dialed",
+    "love-with-your-phone",
+    "ima-do-me",
+    "purple-tears",
+    "if-i-had-the-words",
+    "the-storm",
+    "in-the-morning",
+    "dear-jesse",
+    "cream-puffs"
+  ],
+  "videos": [
+    "Sy7VqNvyaII",
+    "UVdI_V4GDT4",
+    "XA4xAtfbhUQ",
+    "tJiJq7vG-Ms",
+    "_ARozMNkhoY",
+    "je5ZaK9hh0c",
+    "uQfFvDK-KD4",
+    "rHBGznt0iOw",
+    "NfYBXvfkI-w",
+    "ZnYh12_W3YQ",
+    "hsae2KkDcVs",
+    "Sq_j2iZis6w",
+    "2-9SqiMW4Ys",
+    "P8yeNbUEaEg",
+    "ho3gTgtSA1Q",
+    "wWSsTaaHCOI",
+    "_vSwOPyJzCw",
+    "qFPC8ZQhWzQ",
+    "ieGvZShRtmA",
+    "tMAKUmZZ_RM",
+    "q75JXEeOj8Q",
+    "l-xDe53vGXw"
+  ],
+  "about": {
+    "text": "At Loonatic Productions it's our goal to capture the sounds and visuals for your next project and bring them to life.",
+    "services": [
+      {
+        "title": "Sound and Music Composition",
+        "text": "Expert music arrangements and instrumental execution."
+      },
+      {
+        "title": "Sound Mixing",
+        "text": "Realize all the layers to your composition."
+      },
+      {
+        "title": "Mastering",
+        "text": "High quality productions mastered for all devices."
+      },
+      {
+        "title": "Visual Production",
+        "text": "Bring your sound ideas to the eyes."
+      }
+    ],
+    "milestones": [
+      {
+        "number": 8,
+        "label": "Albums"
+      },
+      {
+        "number": 4,
+        "label": "Singles"
+      },
+      {
+        "number": 22,
+        "label": "Music Videos"
+      }
+    ]
+  },
+  "contact": {
+    "email": "info@loonaticproductions.com",
+    "links": {
+      "soundcloud": "https://soundcloud.com/itstheraj",
+      "spotify": "https://open.spotify.com/album/5rwcVlundf8QRkX1o185sV",
+      "youtube": "https://www.youtube.com/channel/UCJ8bVjjr2e1PB0m5gXjSwLg?view_as=subscriber",
+      "instagram": "https://www.instagram.com/rajmaitra/"
+    }
+  }
+}

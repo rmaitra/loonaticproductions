@@ -1,0 +1,1139 @@
+[
+  {
+    "id": "msichanas-dance-with-the-gods",
+    "title": "Msichana’s Dance with the Gods",
+    "type": "album",
+    "artists": ["the-raj"],
+    "description": [
+      "*An eight part musical story of a young girl tricking the gods.*",
+      "",
+      "Earth bubbles and cracks with lava and lightning — an earth left behind by the gods. In a town of rock walls, dust and chains, **Msichana** believes there is more beyond the walls, and climbs over them into the dark.",
+      "",
+      "> This story and music was written by Raj Maitra for *seangarrison's* live painting performance at the University of Minnesota's Layers of Joy https://cla.umn.edu/art/news-events/news/layers-joy-community-celebration-black-art-and-artists-minneapolis",
+      "",
+      "*seangarrison*: https://www.seangarrisonartist.com/"
+    ],
+    "songs": [
+      {
+        "title": "Msichana’s Dance with the Gods",
+        "audio": "https://music.loonaticproductions.com/msichanas-dance-with-the-gods/01-msichanas-dance-with-the-gods.mp3",
+        "download": "https://music.loonaticproductions.com/msichanas-dance-with-the-gods/01-msichanas-dance-with-the-gods.wav",
+        "credits": [
+          { "artist": "the-raj", "role": "Music" },
+          { "artist": "jesse", "role": "Vocals" },
+          { "artist": "joe-moran", "role": "Guitar" }
+        ],
+        "timestamps": [
+          {
+            "time": 0,
+            "movement": "1. Earth",
+            "label": "",
+            "text": "Earth bubbles and cracks with lava and lightning. An earth left behind by the gods."
+          },
+          {
+            "time": 308,
+            "movement": "2. Tangulizi",
+            "label": "Part 1, Life in Chains",
+            "text": "Msichana walks through her town. A town surrounded by rock walls, dust and chains."
+          },
+          {
+            "time": 461,
+            "movement": "2. Tangulizi",
+            "label": "Part 2, Joy Inside Walls",
+            "text": "She finds her family and the town rejoices together as night falls."
+          },
+          {
+            "time": 579,
+            "movement": "3. Imani",
+            "label": "Escape over the Wall and Into The Dark",
+            "text": "Into the night, Msichana thinks of the world beyond their walls. She believes there is more than dust and chains. Driven by faith of something more, Msichana climbs over the wall and into a new world."
+          },
+          {
+            "time": 852,
+            "movement": "4. Blossom",
+            "label": "Part 1, Through Dark",
+            "text": "Msichana wanders aimlessly through the wild."
+          },
+          {
+            "time": 1166,
+            "movement": "4. Blossom",
+            "label": "Part 2, Light off the Mountain",
+            "text": "As dawn arrives, she sees an omen: light atop a mountain that reaches through the clouds."
+          },
+          {
+            "time": 1402,
+            "movement": "5. Ubuntu",
+            "label": "Up the Mountain",
+            "text": "Msichana zigs and zags through rocks and brush. She scales ledges of stone and dust."
+          },
+          {
+            "time": 1656,
+            "movement": "6. Uhuru",
+            "label": "Part 1, Climbing to the Summit",
+            "text": "Msichana summits the mountain of gods and watches them dance."
+          },
+          {
+            "time": 1915,
+            "movement": "6. Uhuru",
+            "label": "Part 2, Dance of Stars",
+            "text": "Gods revel in excess."
+          },
+          {
+            "time": 2024,
+            "movement": "6. Uhuru",
+            "label": "Part 3, Msichana Dances with Gods",
+            "text": "Msichana, in excitement, disguises herself and dances with the Gods."
+          },
+          {
+            "time": 2140,
+            "movement": "6. Uhuru",
+            "label": "Part 4, Judgement",
+            "text": "As she dances, the Gods look upon her in awe of her dance. Enviously, a god pulls the disguise from Msichana. The Gods grimace in disgust of Msichana."
+          },
+          {
+            "time": 2266,
+            "movement": "6. Uhuru",
+            "label": "Part 5, Falling from Paradise",
+            "text": "The Gods throw Msichana from paradise."
+          },
+          {
+            "time": 2401,
+            "movement": "7. Respite",
+            "label": "Spirits Call",
+            "text": "Msichana awakes on the soil beside ice and water. She hears the calls of her people across the landscape and her spirit awakens."
+          },
+          {
+            "time": 2690,
+            "movement": "8. Peace and Earth",
+            "label": "",
+            "text": "Msichana’s spirit fades."
+          }
+        ]
+      }
+    ],
+    "oldTunesNumber": 0
+  },
+  {
+    "id": "reimagination",
+    "title": "Reimagination",
+    "type": "album",
+    "artists": ["the-raj"],
+    "image": "img/reimagination.webp",
+    "links": {
+      "soundcloud": "https://soundcloud.com/itstheraj/reimagination"
+    },
+    "description": [
+      "*Reimagination* is an experimental album by Raj Maitra produced for the 2023 Technicolor Truth Exhibit in Minneapolis.",
+      "",
+      "Reimagination depicts the events of George Floyd uprisings in Minneapolis through audio footage and original musical scores. The words of James Baldwin, Angela Davis and Grace Lee Boggs, commenting on a new reimagined society interweave the musical landscape.",
+      "",
+      "> The title was inspired by a speech by civil rights activist Grace Lee Boggs https://www.reimaginerpe.org/19-2/boggs",
+      "",
+      "**The time has come for us to reimagine everything. We have to reimagine work and go away from labor. We have to reimagine revolution and get beyond protest. We have to think not only about change in our institutions, but changes in ourselves. We are at the stage where the people in charge of the government and industry are running around like chickens with their heads cut off. It’s up to us to reimagine the alternatives and not just protest against them and expect them to do better. We are at the point of a cultural revolution in ourselves and in our institutions that is as far-reaching as the transition from hunting and gathering to agriculture 11,000 years ago, and from agriculture to industry a few hundred years ago. How do we reimagine education? How do we reimagine community? How do we reimagine family? How do we reimagine sexual identity? How do we reimagine everything in the light of a change that is so far reaching and is our responsibility to make? We have to think beyond capitalist categories. We can’t expect them to make it. We have to do the reimagining ourselves.**"
+    ],
+    "songs": [
+      {
+        "title": "Reimagination",
+        "audio": "https://music.loonaticproductions.com/reimagination/01-reimagination.mp3",
+        "download": "https://music.loonaticproductions.com/reimagination/01-reimagination.wav",
+        "credits": [
+          { "artist": "the-raj", "role": "Music" },
+          { "artist": "jesse", "role": "Vocals" },
+          { "artist": "joe-moran", "role": "Guitar" }
+        ]
+      }
+    ],
+    "oldTunesNumber": 1
+  },
+  {
+    "id": "era-of-women",
+    "title": "Era of Women",
+    "type": "album",
+    "artists": ["the-raj"],
+    "image": "img/era_of_women.webp",
+    "links": {
+      "soundcloud": "https://soundcloud.com/itstheraj/era-of-women-featuring-jessica-franklin"
+    },
+    "description": [
+      "**Era of Women** is an experimental album that documents the latest wave of feminism post the Dobbs decision to repeal Roe vs Wade. The story is told through the audio footage from modern feminists such as Professor Angela Davis, Lieutenant Governor Peggy Flanagan (of Minnesota), Justice Sonia Sotomayor, and Malala Yousafzai. The album is a single 15 minute 20 second piece, and was displayed in the 2024 Exhibit **The Technicolor Truth: Art for the Anti-Antagonists**, a fine art exhibit at Grace Trinity Community Church in Uptown, Minneapolis. The album played on surround sound speakers on a loop throughout the exhibit.",
+      "",
+      "The album features **Joe Moran** on guitar and **Jessica Franklin** on vocals and is available for free on soundcloud.",
+      "",
+      "**Era of Women** depicts the events after the Supreme Court of the United States's Dobbs decision, effectively repealing the right for women to receive an abortion. The aftermath propelled a new movement of feminism: states across the nation codified abortion, people took to the streets.",
+      "",
+      "**Era of Women** describes the new wave of feminism through audio footage of protestors, activists Angela Davis and Malala Yousafzai, and Justice Sonia Sotomayor."
+    ],
+    "songs": [
+      {
+        "title": "Era of Women",
+        "audio": "https://music.loonaticproductions.com/era-of-women/01-era-of-women.mp3",
+        "download": "https://music.loonaticproductions.com/era-of-women/01-era-of-women.wav",
+        "credits": [
+          { "artist": "the-raj", "role": "Music" },
+          { "artist": "jesse", "role": "Vocals" },
+          { "artist": "joe-moran", "role": "Guitar" }
+        ]
+      }
+    ],
+    "oldTunesNumber": 2
+  },
+  {
+    "id": "ima-do-me",
+    "title": "I'ma Do Me",
+    "type": "album",
+    "artists": ["the-raj"],
+    "image": "img/portfolio/ima-do-me.png",
+    "links": {
+      "soundcloud": "https://soundcloud.com/itstheraj/sets/ima-do-me"
+    },
+    "songs": [
+      {
+        "title": "Abide With Me",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/01-abide-with-me.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/01-abide-with-me.wav"
+      },
+      {
+        "title": "Interlude (MN)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/02-interlude-mn.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/02-interlude-mn.wav"
+      },
+      {
+        "title": "Minnesota Made",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/03-minnesota-made.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/03-minnesota-made.wav"
+      },
+      {
+        "title": "Odd Acts of Raj",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/04-odd-acts-of-raj.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/04-odd-acts-of-raj.wav"
+      },
+      {
+        "title": "Interlude (California)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/05-interlude-california.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/05-interlude-california.wav"
+      },
+      {
+        "title": "It's Gonna Be One Of Those Days",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/06-its-gonna-be-one-of-those-days.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/06-its-gonna-be-one-of-those-days.wav"
+      },
+      {
+        "title": "Interlude (Process)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/07-interlude-process.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/07-interlude-process.wav"
+      },
+      {
+        "title": "Word Vomit",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/08-word-vomit.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/08-word-vomit.wav"
+      },
+      {
+        "title": "Intermission (Feat. The Earleys)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/09-intermission-feat-the-earleys.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/09-intermission-feat-the-earleys.wav"
+      },
+      {
+        "title": "Like In Tekken",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/10-like-in-tekken.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/10-like-in-tekken.wav"
+      },
+      {
+        "title": "Interlude (Outing In The City)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/11-interlude-outing-in-the-city.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/11-interlude-outing-in-the-city.wav"
+      },
+      {
+        "title": "Stop Sweating My Grind (Feat. Emil Carson)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/12-stop-sweating-my-grind-feat-emil-carson.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/12-stop-sweating-my-grind-feat-emil-carson.wav"
+      },
+      {
+        "title": "Interlude (Girl On Phone)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/13-interlude-girl-on-phone.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/13-interlude-girl-on-phone.wav"
+      },
+      {
+        "title": "You Can Call Me Bae",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/14-you-can-call-me-bae.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/14-you-can-call-me-bae.wav"
+      },
+      {
+        "title": "Interlude (Bonnie)",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/15-interlude-bonnie.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/15-interlude-bonnie.wav"
+      },
+      {
+        "title": "So Far Away",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/16-so-far-away.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/16-so-far-away.wav"
+      },
+      {
+        "title": "I Dreamt A Dream",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/17-i-dreamt-a-dream.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/17-i-dreamt-a-dream.wav"
+      },
+      {
+        "title": "Look At Us Now",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/18-look-at-us-now.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/18-look-at-us-now.wav"
+      },
+      {
+        "title": "I'ma Do Me",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/19-ima-do-me.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/19-ima-do-me.wav"
+      },
+      {
+        "title": "Outro",
+        "audio": "https://music.loonaticproductions.com/ima-do-me/20-outro.mp3",
+        "download": "https://music.loonaticproductions.com/ima-do-me/20-outro.wav"
+      }
+    ],
+    "oldTunesNumber": 3
+  },
+  {
+    "id": "purple-tears",
+    "title": "Purple Tears",
+    "type": "album",
+    "artists": ["the-raj"],
+    "image": "img/portfolio/purple-tears.png",
+    "links": {
+      "spotify": "https://open.spotify.com/album/5rwcVlundf8QRkX1o185sV"
+    },
+    "songs": [
+      {
+        "title": "This Ain't Easy (Feat. Emil Carson)",
+        "audio": "https://music.loonaticproductions.com/purple-tears/01-this-aint-easy-feat-emil-carson.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/01-this-aint-easy-feat-emil-carson.wav"
+      },
+      {
+        "title": "Mezclado Funk",
+        "audio": "https://music.loonaticproductions.com/purple-tears/02-mezclado-funk.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/02-mezclado-funk.wav"
+      },
+      {
+        "title": "Purple Tears",
+        "audio": "https://music.loonaticproductions.com/purple-tears/03-purple-tears.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/03-purple-tears.wav"
+      },
+      {
+        "title": "Rivers Around the World",
+        "audio": "https://music.loonaticproductions.com/purple-tears/04-rivers-around-the-world.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/04-rivers-around-the-world.wav"
+      },
+      {
+        "title": "Two Fishes",
+        "audio": "https://music.loonaticproductions.com/purple-tears/05-two-fishes.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/05-two-fishes.wav"
+      },
+      {
+        "title": "Why Do We Fall Batman?",
+        "audio": "https://music.loonaticproductions.com/purple-tears/06-why-do-we-fall-batman.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/06-why-do-we-fall-batman.wav"
+      },
+      {
+        "title": "You Can Call Me Raj",
+        "audio": "https://music.loonaticproductions.com/purple-tears/07-you-can-call-me-raj.mp3",
+        "download": "https://music.loonaticproductions.com/purple-tears/07-you-can-call-me-raj.wav"
+      }
+    ],
+    "oldTunesNumber": 4
+  },
+  {
+    "id": "exploration",
+    "title": "Exploration",
+    "type": "album",
+    "artists": ["the-raj"],
+    "songs": [
+      {
+        "title": "Beauty When I Beast",
+        "audio": "https://music.loonaticproductions.com/exploration/01-beauty-when-i-beast.mp3",
+        "download": "https://music.loonaticproductions.com/exploration/01-beauty-when-i-beast.wav"
+      },
+      {
+        "title": "Giants",
+        "audio": "https://music.loonaticproductions.com/exploration/02-giants.mp3",
+        "download": "https://music.loonaticproductions.com/exploration/02-giants.wav"
+      }
+    ],
+    "oldTunesNumber": 5
+  },
+  {
+    "id": "bob-tribute",
+    "title": "A Tribute to Bobby D & The North Country",
+    "type": "album",
+    "artists": ["katie-cashman"],
+    "image": "img/cashman/cover.webp",
+    "description": [
+      "Seven Bob Dylan songs, recorded with love at Loonatic Studios in South Minneapolis by Katie Cashman, Raj Maitra, Kevin Mueller, Andy Karel and Isabelle Gaetz.",
+      "",
+      "With cameos from Miguel Hurtado, Yessica Ramos and William Pearson.",
+      "",
+      "© 2026. All songs written by Robert Zimmerman."
+    ],
+    "art": [
+      { "image": "img/cashman/front.webp", "text": "Front cover" },
+      { "image": "img/cashman/back.webp", "text": "Back cover with the song list" },
+      { "image": "img/cashman/collage.webp", "text": "Collage of a quilt, flowers and a photo of Katie" },
+      { "image": "img/cashman/liner-notes.webp", "text": "Liner notes" },
+      { "image": "img/cashman/label.webp", "text": "Disc label" }
+    ],
+    "artBackground": "img/cashman/pattern.webp",
+    "songs": [
+      {
+        "title": "Don't Think Twice",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/01-dont-think-twice.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/01-dont-think-twice.wav"
+      },
+      {
+        "title": "Tangled Up in Blue",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/02-tangled-up-in-blue.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/02-tangled-up-in-blue.wav"
+      },
+      {
+        "title": "Mr Tambourine Man",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/03-mr-tambourine-man.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/03-mr-tambourine-man.wav"
+      },
+      {
+        "title": "To Make You Feel My Love",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/04-to-make-you-feel-my-love.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/04-to-make-you-feel-my-love.wav"
+      },
+      {
+        "title": "My Back Pages",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/05-my-back-pages.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/05-my-back-pages.wav"
+      },
+      {
+        "title": "Moonshiner",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/06-moonshiner.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/06-moonshiner.wav"
+      },
+      {
+        "title": "It's All Over Now, Baby Blue",
+        "audio": "https://music.loonaticproductions.com/bob-tribute/07-its-all-over-now-baby-blue.mp3",
+        "download": "https://music.loonaticproductions.com/bob-tribute/07-its-all-over-now-baby-blue.wav"
+      }
+    ]
+  },
+  {
+    "id": "if-i-had-the-words",
+    "title": "If I Had the Words",
+    "type": "album",
+    "artists": ["jesse"],
+    "image": "img/article2.jpeg",
+    "links": {
+      "spotify": "https://open.spotify.com/album/00XMFlHLTxBTx3nD6LwVZa?si=YS-9qvFGTLaCZJRnVpqZ1g&dl_branch=1"
+    },
+    "description": [
+      "Jessica \"Jesse\" Franklin is a local singer/songwriter from Minneapolis, MN who had long been working on her first album. After several attempts to work with various producers, she finally connected with Chris Smith, a musician and world-class bassist from south Minneapolis. He reached out to Raj Maitra of Loonatic Productions to realize Jesse's first album. Together they arranged and brought to light the balladic vision of Jesse's first album **If I had the Words**.",
+      "",
+      "The project took the summer of 2020 to finish and was produced by Raj Maitra (of Loonatic Productions) and Chris Smith [Chris Smith Instagram](https://www.instagram.com/cee.smith/)."
+    ],
+    "songs": [
+      {
+        "title": "Damaged",
+        "audio": "https://music.loonaticproductions.com/if-i-had-the-words/01-damaged.mp3",
+        "download": "https://music.loonaticproductions.com/if-i-had-the-words/01-damaged.wav"
+      },
+      {
+        "title": "Wish I Never Met You",
+        "audio": "https://music.loonaticproductions.com/if-i-had-the-words/02-wish-i-never-met-you.mp3",
+        "download": "https://music.loonaticproductions.com/if-i-had-the-words/02-wish-i-never-met-you.wav"
+      },
+      {
+        "title": "Hang Over My Head",
+        "audio": "https://music.loonaticproductions.com/if-i-had-the-words/03-hang-over-my-head.mp3",
+        "download": "https://music.loonaticproductions.com/if-i-had-the-words/03-hang-over-my-head.wav"
+      },
+      {
+        "title": "When I Get to You",
+        "audio": "https://music.loonaticproductions.com/if-i-had-the-words/04-when-i-get-to-you.mp3",
+        "download": "https://music.loonaticproductions.com/if-i-had-the-words/04-when-i-get-to-you.wav"
+      },
+      {
+        "title": "Shelter",
+        "audio": "https://music.loonaticproductions.com/if-i-had-the-words/05-shelter.mp3",
+        "download": "https://music.loonaticproductions.com/if-i-had-the-words/05-shelter.wav"
+      },
+      {
+        "title": "I Don't Have the Words",
+        "audio": "https://music.loonaticproductions.com/if-i-had-the-words/06-i-dont-have-the-words.mp3",
+        "download": "https://music.loonaticproductions.com/if-i-had-the-words/06-i-dont-have-the-words.wav"
+      }
+    ],
+    "oldTunesNumber": 6
+  },
+  {
+    "id": "the-number-you-have-dialed",
+    "title": "The Number You Have Dialed",
+    "type": "album",
+    "artists": ["esber", "the-raj"],
+    "image": "img/portfolio/number-you-have-dialed-cover.webp",
+    "links": {
+      "stream": "https://distrokid.com/hyperfollow/esberandtheraj/the-number-you-have-dialed"
+    },
+    "songs": [
+      {
+        "title": "Queens (feat. Nelson Devereaux)",
+        "audio": "https://music.loonaticproductions.com/the-number-you-have-dialed/01-queens-feat-nelson-devereaux.mp3",
+        "download": "https://music.loonaticproductions.com/the-number-you-have-dialed/01-queens-feat-nelson-devereaux.wav"
+      },
+      {
+        "title": "Something's Gotta Give (feat. David Glen)",
+        "audio": "https://music.loonaticproductions.com/the-number-you-have-dialed/02-somethings-gotta-give-feat-david-glen.mp3",
+        "download": "https://music.loonaticproductions.com/the-number-you-have-dialed/02-somethings-gotta-give-feat-david-glen.wav"
+      },
+      {
+        "title": "Only Call Me (feat. David Glen)",
+        "audio": "https://music.loonaticproductions.com/the-number-you-have-dialed/03-only-call-me-feat-david-glen.mp3",
+        "download": "https://music.loonaticproductions.com/the-number-you-have-dialed/03-only-call-me-feat-david-glen.wav"
+      },
+      {
+        "title": "Your Screen",
+        "audio": "https://music.loonaticproductions.com/the-number-you-have-dialed/04-your-screen.mp3",
+        "download": "https://music.loonaticproductions.com/the-number-you-have-dialed/04-your-screen.wav"
+      }
+    ],
+    "oldTunesNumber": 7
+  },
+  {
+    "id": "yellow-son",
+    "title": "Yellow Son",
+    "type": "album",
+    "artists": ["joe-moran"],
+    "image": "img/yellow-son.webp",
+    "songs": [
+      {
+        "title": "Introduction",
+        "audio": "https://music.loonaticproductions.com/yellow-son/01-introduction.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/01-introduction.wav"
+      },
+      {
+        "title": "The Circus (feat. Eamonn McLain)",
+        "audio": "https://music.loonaticproductions.com/yellow-son/02-the-circus-feat-eamonn-mclain.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/02-the-circus-feat-eamonn-mclain.wav"
+      },
+      {
+        "title": "Bored of Everything",
+        "audio": "https://music.loonaticproductions.com/yellow-son/03-bored-of-everything.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/03-bored-of-everything.wav"
+      },
+      {
+        "title": "Yellow Sun",
+        "audio": "https://music.loonaticproductions.com/yellow-son/04-yellow-sun.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/04-yellow-sun.wav"
+      },
+      {
+        "title": "Leaving Home",
+        "audio": "https://music.loonaticproductions.com/yellow-son/05-leaving-home.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/05-leaving-home.wav"
+      },
+      {
+        "title": "Life of a Pirate (feat. Eamonn McLain)",
+        "audio": "https://music.loonaticproductions.com/yellow-son/06-life-of-a-pirate-feat-eamonn-mclain.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/06-life-of-a-pirate-feat-eamonn-mclain.wav"
+      },
+      {
+        "title": "Overboard",
+        "audio": "https://music.loonaticproductions.com/yellow-son/07-overboard.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/07-overboard.wav"
+      },
+      {
+        "title": "Bottom of the Ocean (feat. Eamonn McLain)",
+        "audio": "https://music.loonaticproductions.com/yellow-son/08-bottom-of-the-ocean-feat-eamonn-mclain.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/08-bottom-of-the-ocean-feat-eamonn-mclain.wav"
+      },
+      {
+        "title": "Anywhere You Go",
+        "audio": "https://music.loonaticproductions.com/yellow-son/09-anywhere-you-go.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/09-anywhere-you-go.wav"
+      },
+      {
+        "title": "I Told You",
+        "audio": "https://music.loonaticproductions.com/yellow-son/10-i-told-you.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/10-i-told-you.wav"
+      },
+      {
+        "title": "No One Will Cry",
+        "audio": "https://music.loonaticproductions.com/yellow-son/11-no-one-will-cry.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/11-no-one-will-cry.wav"
+      },
+      {
+        "title": "Death in the Desert",
+        "audio": "https://music.loonaticproductions.com/yellow-son/12-death-in-the-desert.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/12-death-in-the-desert.wav"
+      },
+      {
+        "title": "Recognize Me",
+        "audio": "https://music.loonaticproductions.com/yellow-son/13-recognize-me.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/13-recognize-me.wav"
+      },
+      {
+        "title": "Let Me Down Easy (feat. Eamonn McLain)",
+        "audio": "https://music.loonaticproductions.com/yellow-son/14-let-me-down-easy-feat-eamonn-mclain.mp3",
+        "download": "https://music.loonaticproductions.com/yellow-son/14-let-me-down-easy-feat-eamonn-mclain.wav"
+      }
+    ],
+    "oldTunesNumber": 8
+  },
+  {
+    "id": "love-with-your-phone",
+    "title": "Love with Your Phone",
+    "type": "album",
+    "artists": ["jono", "the-raj"],
+    "image": "img/love-with-your-phone.webp",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/0ixKcZ4M7G1e9HMciAXnG7",
+      "youtube": "https://www.youtube.com/@therajloonaticproductions2574"
+    },
+    "description": [
+      "**Love with Your Phone** is the first album by Jono and the Raj. It's an electric experimental album about love lost, how we communicate in modern society and where we are going as humanity.",
+      "",
+      "In January of 2020, I (Raj Maitra) moved back to the Twin Cities from San Francisco, California and reached out to Jono Cowgill about producing his first album. I wanted to build a new music studio in Minneapolis and a portfolio of new music. I pitched a concept to Jono: we record the original arrangements of his songs and then I rearrange each song with a new vision. Many of the songs originally had stripped down piano and I wanted to merge the emotive vocals to dancey, hip hop and electric sound. I was experimenting with pop and jazz chord progressions while pushing the level of **weird** to as far as possible without losing digestibility.",
+      "",
+      "This album took about a year to create and finish. At the end we released the album on all major platforms."
+    ],
+    "songs": [
+      {
+        "title": "It's Like We're Together",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/01-its-like-were-together.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/01-its-like-were-together.wav"
+      },
+      {
+        "title": "Cream Puffs",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/02-cream-puffs.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/02-cream-puffs.wav"
+      },
+      {
+        "title": "Love with Your Phone",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/03-love-with-your-phone.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/03-love-with-your-phone.wav"
+      },
+      {
+        "title": "Just the Two of Us",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/04-just-the-two-of-us.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/04-just-the-two-of-us.wav"
+      },
+      {
+        "title": "Other Man",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/05-other-man.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/05-other-man.wav"
+      },
+      {
+        "title": "Ovals",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/06-ovals.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/06-ovals.wav"
+      },
+      {
+        "title": "Politics",
+        "audio": "https://music.loonaticproductions.com/love-with-your-phone/07-politics.mp3",
+        "download": "https://music.loonaticproductions.com/love-with-your-phone/07-politics.wav"
+      }
+    ],
+    "oldTunesNumber": 9
+  },
+  {
+    "id": "john-swardson-sessions",
+    "title": "John Swardson Sessions",
+    "type": "sessions",
+    "artists": ["john-swardson"],
+    "image": "https://f4.bcbits.com/img/a3199116593_16.jpg",
+    "songs": [
+      {
+        "title": "The Storm",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/01-the-storm.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/01-the-storm.wav",
+        "image": "https://f4.bcbits.com/img/a3199116593_16.jpg"
+      },
+      {
+        "title": "Leaves",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/02-leaves.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/02-leaves.wav"
+      },
+      {
+        "title": "When the Demons Call",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/03-when-the-demons-call.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/03-when-the-demons-call.wav",
+        "image": "img/john-swardson-when-the-demons-call.webp"
+      },
+      {
+        "title": "Grand Marais (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/04-grand-marais-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/04-grand-marais-rough.wav"
+      },
+      {
+        "title": "Island and the Eagle Tree (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/05-island-and-the-eagle-tree-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/05-island-and-the-eagle-tree-rough.wav"
+      },
+      {
+        "title": "Ohio (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/06-ohio-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/06-ohio-rough.wav"
+      },
+      {
+        "title": "Song For Lulu (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/07-song-for-lulu-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/07-song-for-lulu-rough.wav"
+      },
+      {
+        "title": "The Night (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/08-the-night-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/08-the-night-rough.wav"
+      },
+      {
+        "title": "There's No One Left (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/09-theres-no-one-left-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/09-theres-no-one-left-rough.wav"
+      },
+      {
+        "title": "This Sea (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/10-this-sea-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/10-this-sea-rough.wav"
+      },
+      {
+        "title": "Be More (Rough)",
+        "audio": "https://music.loonaticproductions.com/john-swardson-sessions/11-be-more-rough.mp3",
+        "download": "https://music.loonaticproductions.com/john-swardson-sessions/11-be-more-rough.wav"
+      }
+    ],
+    "oldTunesNumber": 10
+  },
+  {
+    "id": "joe-moran-singles",
+    "title": "Joe Moran Singles",
+    "type": "sessions",
+    "artists": ["joe-moran"],
+    "songs": [
+      {
+        "title": "Don't You Know",
+        "audio": "https://music.loonaticproductions.com/joe-moran-singles/01-dont-you-know.mp3",
+        "download": "https://music.loonaticproductions.com/joe-moran-singles/01-dont-you-know.wav"
+      }
+    ],
+    "oldTunesNumber": 11
+  },
+  {
+    "id": "caleb-and-kelsey-sessions",
+    "title": "Caleb and Kelsey Sessions",
+    "type": "sessions",
+    "artists": ["caleb-and-kelsey"],
+    "songs": [
+      {
+        "title": "Eve",
+        "audio": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/01-eve.mp3",
+        "download": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/01-eve.wav"
+      },
+      {
+        "title": "Get Behind the World",
+        "audio": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/02-get-behind-the-world.mp3",
+        "download": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/02-get-behind-the-world.wav"
+      },
+      {
+        "title": "Jericho",
+        "audio": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/03-jericho.mp3",
+        "download": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/03-jericho.wav"
+      },
+      {
+        "title": "Loves No Rest",
+        "audio": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/04-loves-no-rest.mp3",
+        "download": "https://music.loonaticproductions.com/caleb-and-kelsey-sessions/04-loves-no-rest.wav"
+      }
+    ],
+    "oldTunesNumber": 12
+  },
+  {
+    "id": "life-of-the-party",
+    "title": "Life of the Party",
+    "type": "album",
+    "artists": ["emil-carson"],
+    "songs": [
+      {
+        "title": "Spring Break",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/01-spring-break.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/01-spring-break.wav"
+      },
+      {
+        "title": "Bath House Blues",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/02-bath-house-blues.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/02-bath-house-blues.wav"
+      },
+      {
+        "title": "Groupon",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/03-groupon.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/03-groupon.wav"
+      },
+      {
+        "title": "Bro Code",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/04-bro-code.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/04-bro-code.wav"
+      },
+      {
+        "title": "Covid Zombies",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/05-covid-zombies.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/05-covid-zombies.wav"
+      },
+      {
+        "title": "I'm So Sexy",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/06-im-so-sexy.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/06-im-so-sexy.wav"
+      },
+      {
+        "title": "Rubik's Cube",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/07-rubiks-cube.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/07-rubiks-cube.wav"
+      },
+      {
+        "title": "Flip'n That Shit",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/08-flipn-that-shit.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/08-flipn-that-shit.wav"
+      },
+      {
+        "title": "Coffe Break",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/09-coffe-break.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/09-coffe-break.wav"
+      },
+      {
+        "title": "What Makes You Masculine?",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/10-what-makes-you-masculine.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/10-what-makes-you-masculine.wav"
+      },
+      {
+        "title": "Woke Up and Started Dreamin'",
+        "audio": "https://music.loonaticproductions.com/life-of-the-party/11-woke-up-and-started-dreamin.mp3",
+        "download": "https://music.loonaticproductions.com/life-of-the-party/11-woke-up-and-started-dreamin.wav"
+      }
+    ],
+    "oldTunesNumber": 13
+  },
+  {
+    "id": "kelsey-and-kaia-sessions",
+    "title": "Kelsey and Kaia Sessions",
+    "type": "sessions",
+    "artists": ["porter-sisters"],
+    "songs": [
+      {
+        "title": "Afterglow",
+        "audio": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/01-afterglow.mp3",
+        "download": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/01-afterglow.wav"
+      },
+      {
+        "title": "Let the Mystery Be",
+        "audio": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/02-let-the-mystery-be.mp3",
+        "download": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/02-let-the-mystery-be.wav"
+      },
+      {
+        "title": "Winter Song",
+        "audio": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/03-winter-song.mp3",
+        "download": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/03-winter-song.wav"
+      },
+      {
+        "title": "Never Til Now",
+        "audio": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/04-never-til-now.mp3",
+        "download": "https://music.loonaticproductions.com/kelsey-and-kaia-sessions/04-never-til-now.wav"
+      }
+    ],
+    "oldTunesNumber": 14
+  },
+  {
+    "id": "hannah-bartell-sessions",
+    "title": "Hannah Bartell Sessions",
+    "type": "sessions",
+    "artists": ["hannah-bartell"],
+    "songs": [
+      {
+        "title": "Huey",
+        "audio": "https://music.loonaticproductions.com/hannah-bartell-sessions/01-huey.mp3",
+        "download": "https://music.loonaticproductions.com/hannah-bartell-sessions/01-huey.wav"
+      },
+      {
+        "title": "The Best Part",
+        "audio": "https://music.loonaticproductions.com/hannah-bartell-sessions/02-the-best-part.mp3",
+        "download": "https://music.loonaticproductions.com/hannah-bartell-sessions/02-the-best-part.wav"
+      }
+    ],
+    "oldTunesNumber": 15
+  },
+  {
+    "id": "a-coaches-coach-w-sabrina-and-raj",
+    "title": "A Coaches Coach - w/ Sabrina and Raj",
+    "type": "podcast",
+    "artists": ["sabrina-patlan", "the-raj"],
+    "songs": [
+      {
+        "title": "Episode 1",
+        "audio": "https://music.loonaticproductions.com/a-coaches-coach-w-sabrina-and-raj/01-episode-1.mp3",
+        "download": "https://music.loonaticproductions.com/a-coaches-coach-w-sabrina-and-raj/01-episode-1.wav"
+      }
+    ],
+    "oldTunesNumber": 16
+  },
+  {
+    "id": "megan-jones-sessions",
+    "title": "Megan Jones Sessions",
+    "type": "sessions",
+    "artists": ["megan-jones"],
+    "songs": [
+      {
+        "title": "Get You",
+        "audio": "https://music.loonaticproductions.com/megan-jones-sessions/01-get-you.mp3",
+        "download": "https://music.loonaticproductions.com/megan-jones-sessions/01-get-you.wav"
+      }
+    ],
+    "oldTunesNumber": 17
+  },
+  {
+    "id": "michael-hannah-sessions",
+    "title": "Michael Hannah Sessions",
+    "type": "sessions",
+    "artists": ["michael-hannah"],
+    "songs": [
+      {
+        "title": "Anymore",
+        "audio": "https://music.loonaticproductions.com/michael-hannah-sessions/01-anymore.mp3",
+        "download": "https://music.loonaticproductions.com/michael-hannah-sessions/01-anymore.wav"
+      },
+      {
+        "title": "Sway",
+        "audio": "https://music.loonaticproductions.com/michael-hannah-sessions/02-sway.mp3"
+      }
+    ],
+    "oldTunesNumber": 18
+  },
+  {
+    "id": "landon-sessions",
+    "title": "Landon Sessions",
+    "type": "sessions",
+    "artists": ["landon"],
+    "songs": [
+      {
+        "title": "Insanity",
+        "audio": "https://music.loonaticproductions.com/landon-sessions/01-insanity.mp3",
+        "download": "https://music.loonaticproductions.com/landon-sessions/01-insanity.wav"
+      }
+    ],
+    "oldTunesNumber": 19
+  },
+  {
+    "id": "caylen-larson-sessions",
+    "title": "Caylen Larson Sessions",
+    "type": "sessions",
+    "artists": ["caylen-larson"],
+    "songs": [
+      {
+        "title": "Confirmation",
+        "audio": "https://music.loonaticproductions.com/caylen-larson-sessions/01-confirmation.mp3",
+        "download": "https://music.loonaticproductions.com/caylen-larson-sessions/01-confirmation.wav"
+      }
+    ],
+    "oldTunesNumber": 20
+  },
+  {
+    "id": "unfinished-works",
+    "title": "Unfinished Works",
+    "type": "sessions",
+    "artists": ["the-raj"],
+    "songs": [
+      {
+        "title": "Arrived",
+        "audio": "https://music.loonaticproductions.com/unfinished-works/01-arrived.mp3",
+        "download": "https://music.loonaticproductions.com/unfinished-works/01-arrived.wav"
+      },
+      {
+        "title": "I'ma Do Me (Revamp)",
+        "audio": "https://music.loonaticproductions.com/unfinished-works/02-ima-do-me-revamp.mp3",
+        "download": "https://music.loonaticproductions.com/unfinished-works/02-ima-do-me-revamp.wav"
+      },
+      {
+        "title": "You and I",
+        "audio": "https://music.loonaticproductions.com/unfinished-works/03-you-and-i.mp3",
+        "download": "https://music.loonaticproductions.com/unfinished-works/03-you-and-i.wav"
+      },
+      {
+        "title": "Mortal Coil",
+        "audio": "https://music.loonaticproductions.com/unfinished-works/04-mortal-coil.mp3",
+        "download": "https://music.loonaticproductions.com/unfinished-works/04-mortal-coil.wav"
+      }
+    ],
+    "oldTunesNumber": 21
+  },
+  {
+    "id": "the-sting-of-the-nettle",
+    "title": "The Sting of the Nettle",
+    "type": "album",
+    "artists": ["the-stinging-nettles"],
+    "songs": [
+      {
+        "title": "Alien",
+        "audio": "https://music.loonaticproductions.com/the-sting-of-the-nettle/01-alien.mp3",
+        "download": "https://music.loonaticproductions.com/the-sting-of-the-nettle/01-alien.wav"
+      },
+      {
+        "title": "Die Everyday",
+        "audio": "https://music.loonaticproductions.com/the-sting-of-the-nettle/02-die-everyday.mp3",
+        "download": "https://music.loonaticproductions.com/the-sting-of-the-nettle/02-die-everyday.wav"
+      },
+      {
+        "title": "I Like Thinking",
+        "audio": "https://music.loonaticproductions.com/the-sting-of-the-nettle/03-i-like-thinking.mp3",
+        "download": "https://music.loonaticproductions.com/the-sting-of-the-nettle/03-i-like-thinking.wav"
+      },
+      {
+        "title": "Manchild",
+        "audio": "https://music.loonaticproductions.com/the-sting-of-the-nettle/04-manchild.mp3",
+        "download": "https://music.loonaticproductions.com/the-sting-of-the-nettle/04-manchild.wav"
+      }
+    ],
+    "oldTunesNumber": 22
+  },
+  {
+    "id": "jono-sessions",
+    "title": "Jono Sessions",
+    "type": "sessions",
+    "artists": ["jono"],
+    "songs": [
+      {
+        "title": "Katie Jones Folk!",
+        "audio": "https://music.loonaticproductions.com/jono-sessions/01-katie-jones-folk.mp3",
+        "download": "https://music.loonaticproductions.com/jono-sessions/01-katie-jones-folk.wav"
+      },
+      {
+        "title": "Vote Katie!",
+        "audio": "https://music.loonaticproductions.com/jono-sessions/02-vote-katie.mp3",
+        "download": "https://music.loonaticproductions.com/jono-sessions/02-vote-katie.wav"
+      },
+      {
+        "title": "Big Jones and the Magician",
+        "audio": "https://music.loonaticproductions.com/jono-sessions/03-big-jones-and-the-magician.mp3",
+        "download": "https://music.loonaticproductions.com/jono-sessions/03-big-jones-and-the-magician.wav"
+      },
+      {
+        "title": "Dandelion Wine",
+        "audio": "https://music.loonaticproductions.com/jono-sessions/04-dandelion-wine.mp3",
+        "download": "https://music.loonaticproductions.com/jono-sessions/04-dandelion-wine.wav"
+      },
+      {
+        "title": "Southside Lover",
+        "audio": "https://music.loonaticproductions.com/jono-sessions/05-southside-lover.mp3",
+        "download": "https://music.loonaticproductions.com/jono-sessions/05-southside-lover.wav"
+      },
+      {
+        "title": "Wayside",
+        "audio": "https://music.loonaticproductions.com/jono-sessions/06-wayside.mp3",
+        "download": "https://music.loonaticproductions.com/jono-sessions/06-wayside.wav"
+      }
+    ],
+    "oldTunesNumber": 23
+  },
+  {
+    "id": "rough-covers-and-whiskey-with-rudy",
+    "title": "Rough Covers and Whiskey with Rudy",
+    "type": "sessions",
+    "artists": ["rudy-nelson"],
+    "songs": [
+      {
+        "title": "Case of You",
+        "audio": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/01-case-of-you.mp3",
+        "download": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/01-case-of-you.wav"
+      },
+      {
+        "title": "Christmas Time is Here",
+        "audio": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/02-christmas-time-is-here.mp3",
+        "download": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/02-christmas-time-is-here.wav"
+      },
+      {
+        "title": "Come Fly Away",
+        "audio": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/03-come-fly-away.mp3",
+        "download": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/03-come-fly-away.wav"
+      },
+      {
+        "title": "Curse of the Blackened Eye",
+        "audio": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/04-curse-of-the-blackened-eye.mp3",
+        "download": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/04-curse-of-the-blackened-eye.wav"
+      },
+      {
+        "title": "Sway",
+        "audio": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/05-sway.mp3",
+        "download": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/05-sway.wav"
+      },
+      {
+        "title": "Western Skyline",
+        "audio": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/06-western-skyline.mp3",
+        "download": "https://music.loonaticproductions.com/rough-covers-and-whiskey-with-rudy/06-western-skyline.wav"
+      }
+    ],
+    "oldTunesNumber": 24
+  },
+  {
+    "id": "the-storm",
+    "title": "The Storm",
+    "type": "single",
+    "artists": ["john-swardson"],
+    "image": "https://f4.bcbits.com/img/a3199116593_16.jpg",
+    "links": {
+      "bandcamp": "https://johnswardson.bandcamp.com/track/the-storm"
+    },
+    "description": [
+      "In May of 2020, George Floyd was murdered by Derek Chauvin and several other Minneapolis Police on 38th and Chicago Ave. The event triggered widespread protesting across the Twin Cities resulting in violence against peaceful protesters, millions of dollars in property damage and a cry for reform. During that time John Swardson, moved by the events of his community, wrote of that story in **The Storm**. His deep voice elicits a commanding tone over a folk guitar while recanting images from a time in which Minneapolis was broken. The song is ominous. The video was designed to capture a feeling of melancholy and redemption.",
+      "",
+      "After the events of George Floyd's death in May of 2020, many local businesses were damaged. If you are interested in giving back, please check out [Lake Street Council](https://www.visitlakestreet.com/).",
+      "",
+      "John Swardson is a local singer/songwriter from the Twin Cities, Minnesota who was inspired by folk rock artists such as Willie Nelson, Springsteen. The video was produced by Raj Maitra (of Loonatic Productions)."
+    ],
+    "songs": [
+      {
+        "from": "john-swardson-sessions",
+        "song": "The Storm"
+      }
+    ]
+  },
+  {
+    "id": "in-the-morning",
+    "title": "In the Morning",
+    "type": "single",
+    "artists": ["jesse"],
+    "image": "img/ITM.png",
+    "links": {
+      "spotify": "https://open.spotify.com/track/6lpGeMMKrPfZaeg2dhvxzL?si=c475c2c7843240e9"
+    }
+  },
+  {
+    "id": "dear-jesse",
+    "title": "Dear Jesse",
+    "type": "single",
+    "artists": ["jesse"],
+    "image": "img/dear_jesse.png",
+    "links": {
+      "spotify": "https://open.spotify.com/track/2Lg970uEhOyOSCQKbTwnvM?si=9e087c8a83e74ede"
+    }
+  },
+  {
+    "id": "cream-puffs",
+    "title": "Cream Puffs",
+    "type": "single",
+    "artists": ["jono", "the-raj"],
+    "image": "img/cream_puffs.png",
+    "links": {
+      "spotify": "https://open.spotify.com/track/4GJeoUGwztaaXjceGFKeDO?si=10218791342644a2"
+    },
+    "songs": [
+      {
+        "from": "love-with-your-phone",
+        "song": "Cream Puffs"
+      }
+    ]
+  },
+  {
+    "id": "valora",
+    "title": "Valora Musical Scores",
+    "type": "score",
+    "artists": ["the-raj"],
+    "image": "img/article1/valora.png",
+    "description": [
+      "Valora is a product (created by the bay area company Celo) to transact finances, specifically Celo's cryptocurrency. I was contracted to compose several musical compositions with a single underlying theme, ultimately providing a thematic musical suite that best signifies Valora's utility for communal wealth.",
+      "",
+      "The project took 3-4 months, weekly creative debriefs and strict deadlines for each musical composition."
+    ]
+  }
+]

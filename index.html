@@ -5,263 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Loonatic Productions</title>
   <meta name="description" content="Loonatic Productions: Minneapolis Music Production: Rap, Instrumentals, Hip Hop, Music Visual Production.">
-  <meta name="keywords" content="rap,hiphop,visual,rhythm,minneapolis,music production,videography,instrumentals">
-  <meta property="og:title" content="SF Hip Hop and Minneapolis Music Production">
-  <meta property="og:description" content="The Raj: Minneapolis and San Francisco Artist, Rap, Instrumentals, Beats, Hip Hop, Music Visual Production.">
+  <meta property="og:title" content="Loonatic Productions">
+  <meta property="og:description" content="Loonatic Productions: Minneapolis Music Production: Rap, Instrumentals, Hip Hop, Music Visual Production.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.loonaticproductions.com/">
   <meta property="og:image" content="https://www.loonaticproductions.com/img/no-stopping-merged.png">
   <link rel="icon" href="img/eye.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,800&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script>
-    // links from the old site looked like /#/era-of-women
+    // links from the first site looked like /#/era-of-women
     const old = location.hash.match(/^#\/([\w-]+)$/);
     if (old) location.replace(old[1] + ".html");
   </script>
+  <script type="module" src="js/site.js"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html"><img src="img/eye.png" alt="" width="42" height="39">LOONATIC PRODUCTIONS</a>
     <nav>
-      <a href="#about">About</a>
-      <a href="#listen">Listen</a>
-      <a href="#videos">Watch</a>
+      <a href="index.html#artists">Artists</a>
+      <a href="index.html#music">Music</a>
+      <a href="index.html#videos">Videos</a>
       <a href="loonatic-tunes.html">Tunes</a>
+      <a href="index.html#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main>
-    <section class="dark hero">
-      <img src="img/no-stopping-merged.png" alt="There's no stopping a Loonatic" width="1167" height="815">
-    </section>
+  <!-- js/site.js fills this in from the files in data/ -->
+  <main tabindex="-1"><noscript>This page needs JavaScript.</noscript></main>
 
-    <section class="dark about" id="about">
-      <h2>About</h2>
-      <p class="lead">At Loonatic Productions it's our goal to capture the sounds and visuals for your next project and bring them to life.</p>
-      <div class="services">
-        <div><h3>Sound and Music Composition</h3><p>Expert music arrangements and instrumental execution.</p></div>
-        <div><h3>Sound Mixing</h3><p>Realize all the layers to your composition.</p></div>
-        <div><h3>Mastering</h3><p>High quality productions mastered for all devices.</p></div>
-        <div><h3>Visual Production</h3><p>Bring your sound ideas to the eyes.</p></div>
-      </div>
-    </section>
-
-    <section class="dark">
-      <h2>Milestones</h2>
-      <div class="grid milestones">
-        <div><b>7</b>Albums</div>
-        <div><b>4</b>Singles</div>
-        <div><b>22</b>Music Videos</div>
-      </div>
-    </section>
-
-    <!-- To add an album or single, copy one <a class="card"> block. -->
-    <section id="listen">
-      <h2>Listen</h2>
-      <div class="grid">
-        <a class="card album" href="era-of-women.html">
-          <img src="img/era_of_women.webp" alt="" loading="lazy">
-          <h3>Era of Women</h3>
-          <strong>The Raj!</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" target="_blank" href="https://soundcloud.com/itstheraj/reimagination">
-          <img src="img/reimagination.webp" alt="" loading="lazy">
-          <h3>Reimagination</h3>
-          <strong>The Raj!</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" target="_blank" href="https://distrokid.com/hyperfollow/esberandtheraj/the-number-you-have-dialed">
-          <img src="img/portfolio/number-you-have-dialed-cover.webp" alt="" loading="lazy">
-          <h3>The Number You Have Dialed</h3>
-          <strong>Esber and The Raj!</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" href="love-with-your-phone.html">
-          <img src="img/love-with-your-phone.webp" alt="" loading="lazy">
-          <h3>Love with Your Phone</h3>
-          <strong>Jono and The Raj!</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" target="_blank" href="https://soundcloud.com/itstheraj/sets/ima-do-me">
-          <img src="img/portfolio/ima-do-me.png" alt="" loading="lazy">
-          <h3>I&#x27;ma Do Me</h3>
-          <strong>The Raj!</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" target="_blank" href="https://open.spotify.com/album/5rwcVlundf8QRkX1o185sV">
-          <img src="img/portfolio/purple-tears.png" alt="" loading="lazy">
-          <h3>Purple Tears</h3>
-          <strong>The Raj!</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" href="jesse-if-i-had-the-words.html">
-          <img src="img/article2.jpeg" alt="" loading="lazy">
-          <h3>If I Had the Words</h3>
-          <strong>Jesse</strong>
-          <small>Album</small>
-        </a>
-        <a class="card album" href="john-swardson-the-storm.html">
-          <img src="https://f4.bcbits.com/img/a3199116593_16.jpg" alt="" loading="lazy">
-          <h3>The Storm</h3>
-          <strong>John Swardson</strong>
-          <small>Single</small>
-        </a>
-        <a class="card album" target="_blank" href="https://open.spotify.com/track/6lpGeMMKrPfZaeg2dhvxzL?si=c475c2c7843240e9">
-          <img src="img/ITM.png" alt="" loading="lazy">
-          <h3>In the Morning</h3>
-          <strong>Jesse</strong>
-          <small>Single</small>
-        </a>
-        <a class="card album" target="_blank" href="https://open.spotify.com/track/2Lg970uEhOyOSCQKbTwnvM?si=9e087c8a83e74ede">
-          <img src="img/dear_jesse.png" alt="" loading="lazy">
-          <h3>Dear Jesse</h3>
-          <strong>Jesse</strong>
-          <small>Single</small>
-        </a>
-        <a class="card album" target="_blank" href="https://open.spotify.com/track/4GJeoUGwztaaXjceGFKeDO?si=10218791342644a2">
-          <img src="img/cream_puffs.png" alt="" loading="lazy">
-          <h3>Cream Puffs</h3>
-          <strong>Jono and The Raj!</strong>
-          <small>Single</small>
-        </a>
-      </div>
-    </section>
-
-    <!-- To add a video, copy a block and change the YouTube id in both places. -->
-    <section id="videos">
-      <h2>Watch</h2>
-      <div class="grid">
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=Sy7VqNvyaII">
-          <img src="https://i.ytimg.com/vi/Sy7VqNvyaII/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Cream Puffs</h3>
-          <strong>Jono and the Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=UVdI_V4GDT4">
-          <img src="https://i.ytimg.com/vi/UVdI_V4GDT4/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Minnesota Made</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=XA4xAtfbhUQ">
-          <img src="https://i.ytimg.com/vi/XA4xAtfbhUQ/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Landslide</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=tJiJq7vG-Ms">
-          <img src="https://i.ytimg.com/vi/tJiJq7vG-Ms/hqdefault.jpg" alt="" loading="lazy">
-          <h3>The Leaves (Live at Raj&#x27;s)</h3>
-          <strong>John Swardson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=_ARozMNkhoY">
-          <img src="https://i.ytimg.com/vi/_ARozMNkhoY/hqdefault.jpg" alt="" loading="lazy">
-          <h3>That Western Skyline (Live at Raj&#x27;s)</h3>
-          <strong>Rudy Nelson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=je5ZaK9hh0c">
-          <img src="https://i.ytimg.com/vi/je5ZaK9hh0c/hqdefault.jpg" alt="" loading="lazy">
-          <h3>The Storm</h3>
-          <strong>John Swardson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=uQfFvDK-KD4">
-          <img src="https://i.ytimg.com/vi/uQfFvDK-KD4/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Trask 3</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=rHBGznt0iOw">
-          <img src="https://i.ytimg.com/vi/rHBGznt0iOw/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Have You Eva Seen</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=NfYBXvfkI-w">
-          <img src="https://i.ytimg.com/vi/NfYBXvfkI-w/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Bro Code</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=ZnYh12_W3YQ">
-          <img src="https://i.ytimg.com/vi/ZnYh12_W3YQ/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Rubik&#x27;s Cube</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=hsae2KkDcVs">
-          <img src="https://i.ytimg.com/vi/hsae2KkDcVs/hqdefault.jpg" alt="" loading="lazy">
-          <h3>&#x27;Rona in Minnesota</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=Sq_j2iZis6w">
-          <img src="https://i.ytimg.com/vi/Sq_j2iZis6w/hqdefault.jpg" alt="" loading="lazy">
-          <h3>MPLS RIOT</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=2-9SqiMW4Ys">
-          <img src="https://i.ytimg.com/vi/2-9SqiMW4Ys/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Booty Rockin&#x27; Everywhere</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=P8yeNbUEaEg">
-          <img src="https://i.ytimg.com/vi/P8yeNbUEaEg/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Summer Camp</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=ho3gTgtSA1Q">
-          <img src="https://i.ytimg.com/vi/ho3gTgtSA1Q/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Spring Fling</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=wWSsTaaHCOI">
-          <img src="https://i.ytimg.com/vi/wWSsTaaHCOI/hqdefault.jpg" alt="" loading="lazy">
-          <h3>What Makes You Masculine</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=_vSwOPyJzCw">
-          <img src="https://i.ytimg.com/vi/_vSwOPyJzCw/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Groupon (feat. The Raj!)</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=qFPC8ZQhWzQ">
-          <img src="https://i.ytimg.com/vi/qFPC8ZQhWzQ/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Happy Grind</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=ieGvZShRtmA">
-          <img src="https://i.ytimg.com/vi/ieGvZShRtmA/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Giants</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=tMAKUmZZ_RM">
-          <img src="https://i.ytimg.com/vi/tMAKUmZZ_RM/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Midi Me</h3>
-          <strong>The Raj!</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=q75JXEeOj8Q">
-          <img src="https://i.ytimg.com/vi/q75JXEeOj8Q/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Woke Up and Started Dreamin</h3>
-          <strong>Emil Carson</strong>
-        </a>
-        <a class="card video" target="_blank" href="https://www.youtube.com/watch?v=l-xDe53vGXw">
-          <img src="https://i.ytimg.com/vi/l-xDe53vGXw/hqdefault.jpg" alt="" loading="lazy">
-          <h3>Beat 576</h3>
-          <strong>The Raj!</strong>
-        </a>
-      </div>
-    </section>
-
-    <img class="loon" src="img/loon-profile.png" alt="" width="1168" height="637" loading="lazy">
-  </main>
-
-  <footer id="contact" class="dark">
-    <h2>Follow the Music!</h2>
-    <div class="icons">
-      <a target="_blank" href="https://soundcloud.com/itstheraj"><img src="img/soundcloud.svg" alt="SoundCloud" height="50"></a>
-      <a target="_blank" href="https://open.spotify.com/album/5rwcVlundf8QRkX1o185sV"><img src="img/spotify.svg" alt="Spotify" height="50"></a>
-      <a target="_blank" href="https://www.youtube.com/channel/UCJ8bVjjr2e1PB0m5gXjSwLg?view_as=subscriber"><img src="img/yt.png" alt="YouTube" height="50"></a>
-      <a target="_blank" href="https://www.instagram.com/rajmaitra/"><img src="img/ig.png" alt="Instagram" height="50"></a>
-    </div>
-    <h2>Contact</h2>
-    <div class="contact">
-      <div><strong>Instagram</strong><a target="_blank" href="https://www.instagram.com/rajmaitra/">@rajmaitra</a></div>
-      <div><strong>Email</strong><a href="mailto:info@loonaticproductions.com">info@loonaticproductions.com</a></div>
-    </div>
+  <footer id="contact">
+    <h2>Let’s make something</h2>
+    <div class="buttons"><a class="main" href="mailto:info@loonaticproductions.com">info@loonaticproductions.com</a></div>
+    <small>Loonatic Productions, Minneapolis</small>
   </footer>
 </body>
 </html>

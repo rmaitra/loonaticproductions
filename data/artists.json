@@ -1,0 +1,101 @@
+[
+  {
+    "id": "the-raj",
+    "name": "The Raj!",
+    "fullName": "Raj Maitra",
+    "image": "img/artists/the-raj.jpg",
+    "links": {
+      "soundcloud": "https://soundcloud.com/itstheraj",
+      "spotify": "https://open.spotify.com/album/5rwcVlundf8QRkX1o185sV",
+      "youtube": "https://www.youtube.com/channel/UCJ8bVjjr2e1PB0m5gXjSwLg?view_as=subscriber",
+      "instagram": "https://www.instagram.com/rajmaitra/"
+    }
+  },
+  {
+    "id": "jesse",
+    "name": "Jesse",
+    "fullName": "Jessica Franklin",
+    "image": "img/artists/jesse.jpg",
+    "links": {
+      "links": "https://linktr.ee/jesseiguess",
+      "spotify": "https://open.spotify.com/album/00XMFlHLTxBTx3nD6LwVZa?si=YS-9qvFGTLaCZJRnVpqZ1g&dl_branch=1",
+      "youtube": "https://www.youtube.com/channel/UC5viCDALgZXoC3SYYzxEb9g",
+      "instagram": "https://www.instagram.com/jesseiguess/"
+    }
+  },
+  {
+    "id": "john-swardson",
+    "name": "John Swardson",
+    "image": "img/artists/john-swardson.jpg",
+    "links": {
+      "website": "https://www.johnswardsonmusic.com/",
+      "spotify": "https://open.spotify.com/artist/695QEt3yBqPBXCOIUXOips",
+      "youtube": "https://www.youtube.com/channel/UCRUVeEV6IWexGF4XL_c80TA",
+      "instagram": "https://www.instagram.com/jsilverdust/"
+    }
+  },
+  {
+    "id": "emil-carson",
+    "name": "Emil Carson",
+    "image": "img/artists/emil-carson.jpg"
+  },
+  {
+    "id": "jono",
+    "name": "Jono",
+    "fullName": "Jono Cowgill"
+  },
+  {
+    "id": "katie-cashman",
+    "name": "Katie Cashman",
+    "image": "img/artists/katie-cashman.jpg"
+  },
+  {
+    "id": "esber",
+    "name": "Esber"
+  },
+  {
+    "id": "joe-moran",
+    "name": "Joe Moran"
+  },
+  {
+    "id": "rudy-nelson",
+    "name": "Rudy Nelson",
+    "image": "img/artists/rudy-nelson.jpg"
+  },
+  {
+    "id": "caleb-and-kelsey",
+    "name": "Caleb and Kelsey"
+  },
+  {
+    "id": "porter-sisters",
+    "name": "Porter Sisters"
+  },
+  {
+    "id": "hannah-bartell",
+    "name": "Hannah Bartell"
+  },
+  {
+    "id": "sabrina-patlan",
+    "name": "Sabrina Patlan"
+  },
+  {
+    "id": "megan-jones",
+    "name": "Megan Jones"
+  },
+  {
+    "id": "michael-hannah",
+    "name": "Michael Hannah"
+  },
+  {
+    "id": "landon",
+    "name": "Landon"
+  },
+  {
+    "id": "caylen-larson",
+    "name": "Caylen Larson"
+  },
+  {
+    "id": "the-stinging-nettles",
+    "name": "The Stinging Nettles"
+  }
+]

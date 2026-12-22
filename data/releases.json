@@ -360,6 +360,7 @@
   {
     "id": "bob-tribute",
     "title": "A Tribute to Bobby D & The North Country",
+    "downloads": false,
     "type": "album",
     "artists": ["katie-cashman"],
     "image": "img/cashman/cover.webp",
@@ -381,38 +382,31 @@
     "songs": [
       {
         "title": "Don't Think Twice",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/01-dont-think-twice.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/01-dont-think-twice.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/01-dont-think-twice.mp3"
       },
       {
         "title": "Tangled Up in Blue",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/02-tangled-up-in-blue.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/02-tangled-up-in-blue.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/02-tangled-up-in-blue.mp3"
       },
       {
         "title": "Mr Tambourine Man",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/03-mr-tambourine-man.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/03-mr-tambourine-man.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/03-mr-tambourine-man.mp3"
       },
       {
         "title": "To Make You Feel My Love",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/04-to-make-you-feel-my-love.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/04-to-make-you-feel-my-love.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/04-to-make-you-feel-my-love.mp3"
       },
       {
         "title": "My Back Pages",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/05-my-back-pages.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/05-my-back-pages.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/05-my-back-pages.mp3"
       },
       {
         "title": "Moonshiner",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/06-moonshiner.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/06-moonshiner.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/06-moonshiner.mp3"
       },
       {
         "title": "It's All Over Now, Baby Blue",
-        "audio": "https://music.loonaticproductions.com/bob-tribute/07-its-all-over-now-baby-blue.mp3",
-        "download": "https://music.loonaticproductions.com/bob-tribute/07-its-all-over-now-baby-blue.wav"
+        "audio": "https://music.loonaticproductions.com/bob-tribute/07-its-all-over-now-baby-blue.mp3"
       }
     ]
   },

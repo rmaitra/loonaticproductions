@@ -49,6 +49,7 @@ Only `id` and `name` are needed. Without a picture, the artist gets one of their
 - `type`: `album`, `single`, `sessions`, `podcast` or `score`.
 - `image`, `links`, `description` and `songs` are optional. Without a cover, one is drawn from the title.
 - A single that's also on an album points at the album's song: `"songs": [{ "from": "new-album", "song": "Song One" }]`.
+- `"downloads": false` takes the download buttons off a release. Leave out its `download` links too.
 - `art` shows more pictures on the release's page: `"art": [{ "image": "img/new-album/back.webp", "text": "Back cover" }]`. `artBackground` is an optional picture behind them.
 - `audio` is what plays and `download` (optional) is what the download button saves. A Dropbox share link works in both, but Dropbox blocks links that get a lot of plays.
 

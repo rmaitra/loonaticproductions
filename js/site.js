@@ -72,8 +72,8 @@ async function share(r, i) {
 function songRow(r, i, found) {
   const s = r.songs[i];
   const credits = s.credits?.map((c) => `${data.artist.get(c.artist)?.name ?? c.name} (${c.role})`).join(", ");
-  const save = el("a.icon", { ...saveLink(s), "aria-label": `Download ${s.title}`, title: "Download" });
-  save.innerHTML = DOWNLOAD;
+  const save = r.downloads !== false && el("a.icon", { ...saveLink(s), "aria-label": `Download ${s.title}`, title: "Download" });
+  if (save) save.innerHTML = DOWNLOAD;
   const row = el("div.song", { onclick: (e) => { if (!e.target.closest("a, button")) player.toggle(r, data.names(r), i); } },
     playButton(r, i), found && cover({ ...r, image: s.image || r.image }),
     el("div", {}, el("strong", {}, s.title), found ? el("small", {}, data.names(r), " · ", el("a", { href: releaseUrl(r) }, r.title)) : credits && el("small", {}, credits)),

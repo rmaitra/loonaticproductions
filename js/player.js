@@ -71,6 +71,7 @@ function go(i, seconds = 0) {
   const { href, target } = saveLink(song);
   save.href = href;
   save.target = target ?? "";
+  save.hidden = release.downloads === false;
   const image = media(song.image || release.image);
   art.hidden = !image;
   if (image) art.src = image;

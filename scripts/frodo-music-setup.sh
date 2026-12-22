@@ -15,6 +15,15 @@ install -d -m 755 -o frodo -g frodo "$DIR"
 cat > "$SITE" <<CADDY
 # Loonatic Productions' songs: only audio files, no listing
 $NAME {
+	# HTTP/1.1 only: over HTTP/2, skipping a few songs could leave the next one waiting
+	# for seconds behind the skipped ones, which share its connection
+	tls {
+		alpn http/1.1
+	}
+	header {
+		-Alt-Svc
+		defer
+	}
 	root * $DIR
 	@other not path *.mp3 *.wav
 	respond @other 404
